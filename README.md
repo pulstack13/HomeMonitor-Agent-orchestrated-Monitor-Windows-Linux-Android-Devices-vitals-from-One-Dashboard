@@ -5,7 +5,7 @@ agents report CPU, memory, disk, network, battery and temperature data to a cent
 controller. The controller stores history in SQLite and serves a live dashboard with no
 cloud account, external CDN, telemetry or public port.
 
-**Version:** 1.0.0  
+**Version:** 1.0.0 
 **License:** [MIT](LICENSE)  
 **Default ports:** TCP 8787 (HTTP dashboard/API), UDP 45892 (optional discovery)
 
